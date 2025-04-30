@@ -30,6 +30,14 @@ Create another terminal as it will turn into uvicorn terminal.
 - By pressing the execute button, it will show the expected result:
 ![image](https://github.com/user-attachments/assets/ae7f004c-6a20-4590-beb0-2ff54d4f1f7a)
 
+### To run the system with a web functionality
+
+Enter this command through powershell terminal
+
+`bin/cake server`
+
+Direct to this [link](http://localhost:8765/nps/) after the CakePHP is successfully running.
+
 # Machine Learning Model
 Model Used: Logistic Regression
 
