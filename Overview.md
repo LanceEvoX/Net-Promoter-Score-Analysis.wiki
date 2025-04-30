@@ -1,6 +1,3 @@
-# Introduction
-
-This project is a Net Promoter Score (NPS) analysis system that combines a PHP (CakePHP) frontend for hospital feedback data entry with a Python FastAPI backend to predict whether a branch is endorsed using a trained logistic regression model.
 
 # Dependencies
 
