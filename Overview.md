@@ -61,6 +61,12 @@ The system consists of:
 
 - Model accuracy is not present as not providing a confidence score.
 
+# Suggestion Improvements
+
+- Add another layer of counting the total of endorsement counts quarterly.
+
+- Replacing the hardcoded dataset with serialized pre-trained model dataset (.pkl file).
+
 # Conclusion
 This system is a simple, functional example of how machine learning can be used to automate feedback classification. It demonstrates the use of FastAPI for rapid API development and scikit-learn for building basic predictive models. With further improvements, this could be extended into a full customer feedback analysis tool.
 
