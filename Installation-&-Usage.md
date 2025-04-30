@@ -1,4 +1,4 @@
-The project needs to be running under Laragon or XAMPP appication.
+This project needs to be running under Laragon or XAMPP application.
 
 # Installation
 
