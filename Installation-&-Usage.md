@@ -17,7 +17,7 @@ Create another terminal as it will turn into uvicorn terminal.
 
 # Usage Instructions
 
-## After starting the server, you can test the FastAPI:
+### After starting the server, you can test the FastAPI
 
 - Open the API docs at: http://localhost:8000/docs
 
