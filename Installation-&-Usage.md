@@ -9,7 +9,9 @@ Run these commands through Visual Studio Code's PowerShell Terminal
 
 ### Step 2: Run the FastAPI server.
 
-Create another terminal as it will turn into uvicorn terminal.
+Once the dependencies is installed, create another terminal as it will turn into uvicorn terminal.
+
+You have to execute this commands every time you re-launch Visual Studio Code.
 
 `cd fastapi`
 
