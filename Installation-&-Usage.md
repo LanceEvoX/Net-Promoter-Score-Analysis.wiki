@@ -54,9 +54,3 @@ Training Data: 40 labeled samples of 3-dimensional sentiment data
 - 0 means Not Endorsed.
 
 You can add more datasets by adding more array list.
-
-# Suggestion Improvements
-
-- Add another layer of counting the total of endorsement counts quarterly.
-
-- Replacing the hardcoded dataset with serialized pre-trained model dataset (.pkl file).
