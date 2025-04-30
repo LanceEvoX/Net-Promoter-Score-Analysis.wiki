@@ -1,3 +1,5 @@
+The project needs to be running under Laragon or XAMPP appication.
+
 # Installation
 
 Run these commands through Visual Studio Code's PowerShell Terminal
