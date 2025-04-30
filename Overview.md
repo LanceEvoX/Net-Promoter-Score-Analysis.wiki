@@ -44,7 +44,7 @@ The system consists of:
 
 - How the data is displayed and used for prediction.
 
-### View: templates/nps/index.php
+### View: `templates/nps/index.php`
 
 - The layout is using Bootstrap.
 
@@ -68,7 +68,7 @@ The system consists of:
 - Replacing the hardcoded dataset with serialized pre-trained model dataset (.pkl file).
 
 # Conclusion
-This system is a simple, functional example of how machine learning can be used to automate feedback classification. It demonstrates the use of FastAPI for rapid API development and scikit-learn for building basic predictive models. With further improvements, this could be extended into a full customer feedback analysis tool.
+This system is simple and a functional example of how the machine learning can be used to automate feedback classification. It demonstrates the use of FastAPI for rapid API development and scikit-learn for building basic predictive models. With further improvements, this could be extended into a full customer feedback analysis tool.
 
 # References
 
